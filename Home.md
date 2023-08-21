@@ -24,17 +24,15 @@ Desde la página de Especificaciones Técnicas, los usuarios podrán hacer clic 
 
 Esto podría incluir información específica del motor, sistema de frenos, suspensión, transmisión, etc.
 
-Arquitectura
+**## Arquitectura**
 La arquitectura de la plataforma se basará en tecnologías web estándar:
 
-Frontend: Se utilizará HTML, CSS y JavaScript para crear la interfaz de usuario amigable y receptiva.
+**Frontend**: Se utilizará HTML, CSS y JavaScript para crear la interfaz de usuario amigable y receptiva.
 
-Backend: Para gestionar las solicitudes y la base de datos de motocicletas, se utilizará un lenguaje de programación como Python o JavaScript (Node.js) con un framework web como Flask o Express.js.
+**Backend**: Para gestionar las solicitudes y la base de datos de motocicletas, se utilizará un lenguaje de programación como JavaScript.
 
-Base de Datos: Se empleará una base de datos relacional (por ejemplo, MySQL o PostgreSQL) para almacenar la información detallada de las motocicletas, incluidas las especificaciones técnicas.
+**Base de Datos**: Se empleará una base de datos relacional para almacenar la información detallada de las motocicletas, incluidas las especificaciones técnicas.
 
-Servidor Web: Se utilizará un servidor web como Apache o Nginx para alojar la plataforma y garantizar su accesibilidad.
-
-Seguridad: Se implementarán medidas de seguridad, como autenticación de usuarios y protección contra ataques, para garantizar la integridad de los datos y la privacidad de los usuarios.
+**Servidor Web**: Se utilizará un servidor web como Apache para alojar la plataforma y garantizar su accesibilidad.
 
 En resumen, esta plataforma proporcionará una solución eficiente y accesible para consultar las especificaciones técnicas de motocicletas, ahorrando tiempo y esfuerzo a los usuarios y profesionales de la industria.
