@@ -11,28 +11,12 @@ La solución propuesta es el desarrollo de una plataforma web que simplificará 
 
 1. Página de Búsqueda
 Los usuarios podrán seleccionar los siguientes criterios: marca, modelo y año de la motocicleta que desean consultar.
-
 Una vez seleccionados estos criterios, se mostrará una lista de resultados con las motocicletas que coinciden con los criterios elegidos.
 
 2. Página de Especificaciones Técnicas
 Al hacer clic en una motocicleta de la lista de resultados, los usuarios serán redirigidos a una página donde se mostrarán las especificaciones técnicas generales de la motocicleta.
-
 Esto incluirá información como el motor, potencia, capacidad del tanque de combustible, dimensiones, etc.
 
 3. Página de Especificaciones Detalladas
 Desde la página de Especificaciones Técnicas, los usuarios podrán hacer clic en una opción para ver las especificaciones técnicas más detalladas de la motocicleta seleccionada.
-
 Esto podría incluir información específica del motor, sistema de frenos, suspensión, transmisión, etc.
-
-**## Arquitectura**
-La arquitectura de la plataforma se basará en tecnologías web estándar:
-
-**Frontend**: Se utilizará HTML, CSS y JavaScript para crear la interfaz de usuario amigable y receptiva.
-
-**Backend**: Para gestionar las solicitudes y la base de datos de motocicletas, se utilizará un lenguaje de programación como JavaScript.
-
-**Base de Datos**: Se empleará una base de datos relacional para almacenar la información detallada de las motocicletas, incluidas las especificaciones técnicas.
-
-**Servidor Web**: Se utilizará un servidor web como Apache para alojar la plataforma y garantizar su accesibilidad.
-
-En resumen, esta plataforma proporcionará una solución eficiente y accesible para consultar las especificaciones técnicas de motocicletas, ahorrando tiempo y esfuerzo a los usuarios y profesionales de la industria.
